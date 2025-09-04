@@ -1,4 +1,4 @@
-{"fields": [{"name": "HasExecutiveDirector",
+{"fields": [{"name": "TESTHasExecutiveDirector",
    "type": "boolean",
    "description": "Indicates whether the association has an Executive Director.",
    "value": "(true, false)",
