@@ -1,0 +1,146 @@
+.. _HasExecutiveDirector:
+
+HasExecutiveDirector
+````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates whether the association has an Executive Director.
+
+
+
+.. _NumberOfBoardMembers:
+
+NumberOfBoardMembers
+````````````````````
+**Data Type:** `positive integer`_
+
+
+
+Indicates the total number of members on the association's board.
+
+
+
+.. _NumberOfPaidBoardMembers:
+
+NumberOfPaidBoardMembers
+````````````````````````
+**Data Type:** `positive integer`_
+
+
+
+The number of paid board members of an association
+
+
+
+.. _HasPaidStaff:
+
+HasPaidStaff
+````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates whether the association has paid staff.
+
+
+
+.. _NumberOfPaidStaff:
+
+NumberOfPaidStaff
+`````````````````
+**Data Type:** `positive integer`_
+
+
+
+The number of paid staff members in the association.
+
+
+
+.. _NumberOfTotalMembers:
+
+NumberOfTotalMembers
+````````````````````
+**Data Type:** `positive integer`_
+
+
+
+The number of total members in an association
+
+
+
+.. _NumberofVotingMembers:
+
+NumberofVotingMembers
+`````````````````````
+**Data Type:** `positive integer`_
+
+
+
+The number of voting members in an association
+
+
+
+.. _NumberOfNonVotingMembers:
+
+NumberOfNonVotingMembers
+````````````````````````
+**Data Type:** `positive integer`_
+
+
+
+The number of non-voting nembers in an association
+
+
+
+.. _HasAccountant:
+
+HasAccountant
+`````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates whether the association has an accountant.
+
+
+
+.. _HasLobbyist:
+
+HasLobbyist
+```````````
+**Data Type:** `boolean`_
+
+
+
+Indicates whether the association has a lobbyist.
+
+
+
+.. _HasLawyer:
+
+HasLawyer
+`````````
+**Data Type:** `boolean`_
+
+
+
+Indicates whether the association has a lawyer
+
+
+
+.. _NumberOfMembers:
+
+NumberOfMembers
+```````````````
+**Data Type:** `positive integer`_
+
+
+
+The total number of members an association has.
+
+
+
+.. _boolean: ../data_types/#boolean
+.. _positive integer: ../data_types/#positive integer
