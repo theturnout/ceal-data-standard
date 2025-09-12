@@ -4,6 +4,7 @@ Parse tableschema to autogenerate documentation
 import re
 import json
 from pathlib import Path
+import sys
 
 def decorate_links(text, words):
     '''
@@ -37,7 +38,8 @@ def create_docs(fields):
     Positional arguments
     fields -- tableschema fields
     '''
-    output_file = Path('source/staffing_leadership/standard.rst.part')
+    #output_file = Path('source/staffing_leadership/standard.rst.part')
+    output_file = Path(str(sys.argv[2])) # if len(sys.argv) > 2 else 'source/staffing_leadership/standard.rst.part'
     core_template = """{ref_label}
 
 {name}
@@ -98,7 +100,9 @@ def create_docs(fields):
 
 def main():
     '''Starts the process of generating documentation'''
-    tableschema = Path('tableschema.json')
+    #tableschema = Path('tableschema.json')
+    # added command line argument for tableschema path
+    tableschema = Path(str(sys.argv[1]))# if len(sys.argv) > 1 else 'tableschema.json')
 
     if tableschema.exists():
         with tableschema.open() as data_file:
@@ -107,5 +111,8 @@ def main():
 
             create_docs(json_fields)
 
+
 if __name__=='__main__':
+
+    
     main()

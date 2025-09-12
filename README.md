@@ -21,8 +21,12 @@ pipenv install
 If you've made changes to the specification, do the following:
 
 ```sh
-pipenv run python tableschema_docs_parser.py
+pipenv run python tableschema_docs_parser.py sys.argv[1] sys.argv[2]
 ```
+
+Where `sys.argv[1]` is the file name for the tableschema.json file and `sys.argv[2]` is the path to write out the rst.part file.
+
+
 
 After executing the above (or assuming you haven't made changes), navigate to the `docs` folder and run the following commands:
 
