@@ -1,0 +1,233 @@
+.. _IsPartOfRegionalAssociation:
+
+IsPartOfRegionalAssociation
+```````````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association is part of a expanded/regional association.
+
+
+
+.. _HasCommittees:
+
+HasCommittees
+`````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association has committees.
+
+
+
+.. _NumberOfCommittees:
+
+NumberOfCommittees
+``````````````````
+**Data Type:** `positive integer`_
+
+
+
+Indicates the total number of committees within the association.
+
+
+
+.. _HasNonProfitStatus:
+
+HasNonProfitStatus
+``````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association is non-profit or not .
+
+
+
+.. _NonProfitType:
+
+NonProfitType
+`````````````
+**Data Type:** `string`_
+
+
+
+Indicates the type of non-profit designation the association holds.
+
+
+
+.. _LeadershipSuccession:
+
+LeadershipSuccession
+````````````````````
+**Data Type:** `string`_
+
+
+
+Indicates the structure used for leadership succession within the association.
+
+
+
+.. _HasBylaws:
+
+HasBylaws
+`````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association has bylaws governing its operations. 
+
+
+
+.. _BylawsLink:
+
+BylawsLink
+``````````
+**Data Type:** `uri`_
+
+
+
+A link to the most recent version of the associations bylaws document.
+
+
+
+.. _LastBylawsUpdateDate:
+
+LastBylawsUpdateDate
+````````````````````
+**Data Type:** `date`_
+
+
+
+The date of the last time the bylaws were updated.
+
+
+
+.. _HasOtherPoliciesProcedures:
+
+HasOtherPoliciesProcedures
+``````````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association has other documented policies or procedures.
+
+
+
+.. _OtherPoliciesProceduresLink:
+
+OtherPoliciesProceduresLink
+```````````````````````````
+**Data Type:** `uri`_
+
+
+
+A link to the associations other documented policies and procedures.
+
+
+
+.. _HasElectionDutiesOnly:
+
+HasElectionDutiesOnly
+`````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association is exclusively responsible for elections.
+
+
+
+.. _HasMentorshipProgram:
+
+HasMentorshipProgram
+````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association offers a mentorship program.
+
+
+
+.. _HasAssociationTrainingProgram:
+
+HasAssociationTrainingProgram
+`````````````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association offers a training program for its members .
+
+
+
+.. _HasStateTrainingProgram:
+
+HasStateTrainingProgram
+```````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association particpates in or is offered training from the state.
+
+
+
+.. _HasTechnicalTrainings:
+
+HasTechnicalTrainings
+`````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association offers any technical programs.
+
+
+
+.. _HasSecurityBestPractices:
+
+HasSecurityBestPractices
+````````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association has security best practices training or guidelines.
+
+
+
+.. _HasCommunicationTrainings:
+
+HasCommunicationTrainings
+`````````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association offers communication trainings programs.
+
+
+
+.. _HasCertificationProgram:
+
+HasCertificationProgram
+```````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association offers a program to certify its members.
+
+
+
+.. _uri: ../data_types/#uri
+.. _string: ../data_types/#string
+.. _date: ../data_types/#date
+.. _boolean: ../data_types/#boolean
+.. _positive integer: ../data_types/#positive integer

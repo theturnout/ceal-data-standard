@@ -1,0 +1,75 @@
+.. _HasEmailList:
+
+HasEmailList
+````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates whether the association maintains an email list for internal/external communications.
+
+
+
+.. _WebsiteLink:
+
+WebsiteLink
+```````````
+**Data Type:** `uri`_
+
+
+
+Link to the website
+
+
+
+.. _HasPublicWebsite:
+
+HasPublicWebsite
+````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates whether the association has a website for the general public.
+
+
+
+.. _HasMembersPortal:
+
+HasMembersPortal
+````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the associations website has a members only portal.
+
+
+
+.. _HasSocialMediaPresence:
+
+HasSocialMediaPresence
+``````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association has a presence on social media platforms.
+
+
+
+.. _ConferenceFrequency:
+
+ConferenceFrequency
+```````````````````
+**Data Type:** `string`_
+
+
+
+The frequency at which the association holds conferences.
+
+
+
+.. _boolean: ../data_types/#boolean
+.. _string: ../data_types/#string
+.. _uri: ../data_types/#uri

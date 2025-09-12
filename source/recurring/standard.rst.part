@@ -1,0 +1,50 @@
+.. _StateName:
+
+StateName
+`````````
+**Data Type:** `string`_
+
+
+
+The name of the state where the association is located.
+
+
+
+.. _AssociationName:
+
+AssociationName
+```````````````
+**Data Type:** `string`_
+
+
+
+The official name of the state association.
+
+
+
+.. _LastUpdatedDate:
+
+LastUpdatedDate
+```````````````
+**Data Type:** `date`_
+
+
+
+Indicates the last time the association's information was updated internally.
+
+
+
+.. _LevelOfGovernment:
+
+LevelOfGovernment
+`````````````````
+**Data Type:** `string`_
+
+
+
+Indicates the level of government at which the association operates.
+
+
+
+.. _date: ../data_types/#date
+.. _string: ../data_types/#string

@@ -44,9 +44,31 @@
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
               <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
 <ul class="current">
-<li class="toctree-l1"><a class="reference internal" href="../staffing_leadership/index.html">Data Fields</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../staffing_leadership/index.html">Staffing and Leadership data definitions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../comms_conferences/index.html">Comms and Conferences data definitions</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../finances/index.html">Finances data definitions</a></li>
-<li class="toctree-l1 current"><a class="current reference internal" href="#">Organization Structure data definitions</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Organization Structure data definitions</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#ispartofregionalassociation">IsPartOfRegionalAssociation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#hascommittees">HasCommittees</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#numberofcommittees">NumberOfCommittees</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#hasnonprofitstatus">HasNonProfitStatus</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#nonprofittype">NonProfitType</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#leadershipsuccession">LeadershipSuccession</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#hasbylaws">HasBylaws</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#bylawslink">BylawsLink</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#lastbylawsupdatedate">LastBylawsUpdateDate</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#hasotherpoliciesprocedures">HasOtherPoliciesProcedures</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#otherpoliciesprocedureslink">OtherPoliciesProceduresLink</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#haselectiondutiesonly">HasElectionDutiesOnly</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#hasmentorshipprogram">HasMentorshipProgram</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#hasassociationtrainingprogram">HasAssociationTrainingProgram</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#hasstatetrainingprogram">HasStateTrainingProgram</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#hastechnicaltrainings">HasTechnicalTrainings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#hassecuritybestpractices">HasSecurityBestPractices</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#hascommunicationtrainings">HasCommunicationTrainings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#hascertificationprogram">HasCertificationProgram</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../recurring/index.html">Recurring data definitions</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../data_types/index.html">Data Types</a></li>
 </ul>
@@ -77,6 +99,101 @@
              
   <section id="organization-structure-data-definitions">
 <h1>Organization Structure data definitions<a class="headerlink" href="#organization-structure-data-definitions" title="Link to this heading"></a></h1>
+<section id="ispartofregionalassociation">
+<span id="id1"></span><h2>IsPartOfRegionalAssociation<a class="headerlink" href="#ispartofregionalassociation" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#boolean">boolean</a></p>
+<p>Indicates if the association is part of a expanded/regional association.</p>
+</section>
+<section id="hascommittees">
+<span id="id2"></span><h2>HasCommittees<a class="headerlink" href="#hascommittees" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#boolean">boolean</a></p>
+<p>Indicates if the association has committees.</p>
+</section>
+<section id="numberofcommittees">
+<span id="id3"></span><h2>NumberOfCommittees<a class="headerlink" href="#numberofcommittees" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#positiveinteger">positive integer</a></p>
+<p>Indicates the total number of committees within the association.</p>
+</section>
+<section id="hasnonprofitstatus">
+<span id="id4"></span><h2>HasNonProfitStatus<a class="headerlink" href="#hasnonprofitstatus" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#boolean">boolean</a></p>
+<p>Indicates if the association is non-profit or not .</p>
+</section>
+<section id="nonprofittype">
+<span id="id5"></span><h2>NonProfitType<a class="headerlink" href="#nonprofittype" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#string">string</a></p>
+<p>Indicates the type of non-profit designation the association holds.</p>
+</section>
+<section id="leadershipsuccession">
+<span id="id6"></span><h2>LeadershipSuccession<a class="headerlink" href="#leadershipsuccession" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#string">string</a></p>
+<p>Indicates the structure used for leadership succession within the association.</p>
+</section>
+<section id="hasbylaws">
+<span id="id7"></span><h2>HasBylaws<a class="headerlink" href="#hasbylaws" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#boolean">boolean</a></p>
+<p>Indicates if the association has bylaws governing its operations.</p>
+</section>
+<section id="bylawslink">
+<span id="id8"></span><h2>BylawsLink<a class="headerlink" href="#bylawslink" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#uri">uri</a></p>
+<p>A link to the most recent version of the associations bylaws document.</p>
+</section>
+<section id="lastbylawsupdatedate">
+<span id="id9"></span><h2>LastBylawsUpdateDate<a class="headerlink" href="#lastbylawsupdatedate" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#date">date</a></p>
+<p>The date of the last time the bylaws were updated.</p>
+</section>
+<section id="hasotherpoliciesprocedures">
+<span id="id10"></span><h2>HasOtherPoliciesProcedures<a class="headerlink" href="#hasotherpoliciesprocedures" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#boolean">boolean</a></p>
+<p>Indicates if the association has other documented policies or procedures.</p>
+</section>
+<section id="otherpoliciesprocedureslink">
+<span id="id11"></span><h2>OtherPoliciesProceduresLink<a class="headerlink" href="#otherpoliciesprocedureslink" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#uri">uri</a></p>
+<p>A link to the associations other documented policies and procedures.</p>
+</section>
+<section id="haselectiondutiesonly">
+<span id="id12"></span><h2>HasElectionDutiesOnly<a class="headerlink" href="#haselectiondutiesonly" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#boolean">boolean</a></p>
+<p>Indicates if the association is exclusively responsible for elections.</p>
+</section>
+<section id="hasmentorshipprogram">
+<span id="id13"></span><h2>HasMentorshipProgram<a class="headerlink" href="#hasmentorshipprogram" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#boolean">boolean</a></p>
+<p>Indicates if the association offers a mentorship program.</p>
+</section>
+<section id="hasassociationtrainingprogram">
+<span id="id14"></span><h2>HasAssociationTrainingProgram<a class="headerlink" href="#hasassociationtrainingprogram" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#boolean">boolean</a></p>
+<p>Indicates if the association offers a training program for its members .</p>
+</section>
+<section id="hasstatetrainingprogram">
+<span id="id15"></span><h2>HasStateTrainingProgram<a class="headerlink" href="#hasstatetrainingprogram" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#boolean">boolean</a></p>
+<p>Indicates if the association particpates in or is offered training from the state.</p>
+</section>
+<section id="hastechnicaltrainings">
+<span id="id16"></span><h2>HasTechnicalTrainings<a class="headerlink" href="#hastechnicaltrainings" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#boolean">boolean</a></p>
+<p>Indicates if the association offers any technical programs.</p>
+</section>
+<section id="hassecuritybestpractices">
+<span id="id17"></span><h2>HasSecurityBestPractices<a class="headerlink" href="#hassecuritybestpractices" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#boolean">boolean</a></p>
+<p>Indicates if the association has security best practices training or guidelines.</p>
+</section>
+<section id="hascommunicationtrainings">
+<span id="id18"></span><h2>HasCommunicationTrainings<a class="headerlink" href="#hascommunicationtrainings" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#boolean">boolean</a></p>
+<p>Indicates if the association offers communication trainings programs.</p>
+</section>
+<section id="hascertificationprogram">
+<span id="id19"></span><h2>HasCertificationProgram<a class="headerlink" href="#hascertificationprogram" title="Link to this heading"></a></h2>
+<p><strong>Data Type:</strong> <a class="reference external" href="../data_types/#boolean">boolean</a></p>
+<p>Indicates if the association offers a program to certify its members.</p>
+</section>
 </section>
 
 
