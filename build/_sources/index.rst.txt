@@ -4,13 +4,17 @@
    contain the root `toctree` directive.
 
 Welcome to CEAL data standard's documentation!
------------
+---------------------------------------------------------
 
 .. toctree::
-   :maxdepth: 2
+   :maxdepth: 3
    :caption: Contents:
 
    staffing_leadership/index
+   comms_conferences/index
+   finances/index
+   organization_structure/index
+   recurring/index
    data_types/index
 
 

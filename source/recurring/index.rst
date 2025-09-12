@@ -1,3 +1,2 @@
 Recurring data definitions
-
------   
+--------------

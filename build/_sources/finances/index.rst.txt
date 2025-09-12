@@ -1,4 +1,3 @@
 Finances data definitions
-
------   
+----------------
 

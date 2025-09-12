@@ -1,3 +1,2 @@
 Organization Structure data definitions
-
------   
+-----------
