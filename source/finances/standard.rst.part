@@ -1,0 +1,244 @@
+.. _HasRequiredDues:
+
+HasRequiredDues
+```````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates whether the association requires members to pay annual dues.
+
+
+
+.. _DueFeeStructure:
+
+DueFeeStructure
+```````````````
+**Data Type:** `string`_
+
+
+
+Indicates how the association  structures the membership fee.
+
+
+
+.. _LastCollectedAnnualDues:
+
+LastCollectedAnnualDues
+```````````````````````
+**Data Type:** `positive decimal  (usd)`_
+
+
+
+Indicates the total amount of the annual dues last collected.
+
+
+
+.. _ConferenceRegistrationFee:
+
+ConferenceRegistrationFee
+`````````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates whether the association collects Registration Fee
+
+
+
+.. _ConferenceFeeStructure:
+
+ConferenceFeeStructure
+``````````````````````
+**Data Type:** `string`_
+
+
+
+Indicates how the association  structures the Conference Registriation fees.
+
+
+
+.. _SponsorshipFees:
+
+SponsorshipFees
+```````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates whether the association collects/has Sponorship Fees
+
+
+
+.. _SponsorshipFeeStructure:
+
+SponsorshipFeeStructure
+```````````````````````
+**Data Type:** `string`_
+
+
+
+Indicates how the association  structures the Sponorship fees.
+
+
+
+.. _Gifts:
+
+Gifts
+`````
+**Data Type:** `boolean`_
+
+
+
+Indicates whether the association collects monetary gifts
+
+
+
+.. _GiftsRevenue:
+
+GiftsRevenue
+````````````
+**Data Type:** `positive decimal  (usd)`_
+
+
+
+The total annual  Gift revenue of the association in US Dollars.
+
+
+
+.. _Grants:
+
+Grants
+``````
+**Data Type:** `boolean`_
+
+
+
+Indicates whether the association has collected any grants
+
+
+
+.. _GrantsRevenue:
+
+GrantsRevenue
+`````````````
+**Data Type:** `positive decimal  (usd)`_
+
+
+
+The total annual  Grant revenue of the association in US Dollars.
+
+
+
+.. _HasCharitableRevenue:
+
+HasCharitableRevenue
+````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates if the association has received any charitable donations
+
+
+
+.. _CharitableRevenue:
+
+CharitableRevenue
+`````````````````
+**Data Type:** `positive decimal  (usd)`_
+
+
+
+The total annual  Charitable revenue of the association in US Dollars.
+
+
+
+.. _InternalScholarship:
+
+InternalScholarship
+```````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates whether the association offers scholarships to members or staff.
+
+
+
+.. _ExternalScholarships:
+
+ExternalScholarships
+````````````````````
+**Data Type:** `boolean`_
+
+
+
+Indicates whether the association offers scholarships to non-members or the public
+
+
+
+.. _AnnualExpenses:
+
+AnnualExpenses
+``````````````
+**Data Type:** `positive decimal  (usd)`_
+
+
+
+Indicates the total annual expenses of the association in US Dollars.
+
+
+
+.. _LastTaxReturnDate:
+
+LastTaxReturnDate
+`````````````````
+**Data Type:** `date`_
+
+
+
+The year of the last submitted IRS tax report by the association.
+
+
+
+.. _LastDeterminationLetterDate:
+
+LastDeterminationLetterDate
+```````````````````````````
+**Data Type:** `date`_
+
+
+
+The year of the last IRS determination letter for tax- exempt status for the association.
+
+
+
+.. _AnnualRevenue:
+
+AnnualRevenue
+`````````````
+**Data Type:** `positive decimal  (usd)`_
+
+
+
+The total annual  revenue of the association in US Dollars.
+
+
+
+.. _EOYNetAssets:
+
+EOYNetAssets
+````````````
+**Data Type:** `positive decimal  (usd)`_
+
+
+
+The association's net assests at the end of the fiscal year in US Dollars.
+
+
+
+.. _positive decimal  (usd): ../data_types/#positive decimal  (usd)
+.. _date: ../data_types/#date
+.. _string: ../data_types/#string
+.. _boolean: ../data_types/#boolean
