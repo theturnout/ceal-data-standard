@@ -26,5 +26,11 @@
   {"name": "ConferenceFrequency",
    "type": "string",
    "description": "The frequency at which the association holds conferences.",
+   "constraints": {
+      "enum": [
+         "annual", 
+         "biannual", 
+         "triannual", 
+         "other"]},
    "value": "(annual, biannual, triannual, other)",
    "CurrentFieldName": "Conference Frequency"}]}

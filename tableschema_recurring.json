@@ -16,5 +16,10 @@
   {"name": "LevelOfGovernment",
    "type": "string",
    "description": "Indicates the level of government at which the association operates.",
+   "constraints": {
+      "enum": [
+         "municipal/town", 
+         "county", 
+         "region"]},
    "value": "municipal/town, county, region",
    "CurrentFieldName": "Level of Government"}]}

@@ -6,6 +6,12 @@
   {"name": "DueFeeStructure",
    "type": "string",
    "description": "Indicates how the association  structures the membership fee.",
+   "constraints": {
+      "enum": [
+         "population", 
+         "individual member", 
+         "member type", 
+         "other"]},
    "value": "(population, individual member, member type, other)",
    "CurrentFieldName": "Due Fee Structure"},
   {"name": "LastCollectedAnnualDues",
@@ -21,6 +27,12 @@
   {"name": "ConferenceFeeStructure",
    "type": "string",
    "description": "Indicates how the association  structures the Conference Registriation fees.",
+   "constraints": {
+      "enum": [
+         "group", 
+         "individual member", 
+         "member type", 
+         "other"]},
    "value": "(group, individual member, member type, other)",
    "CurrentFieldName": "Conference Registration Fee Structure"},
   {"name": "SponsorshipFees",
@@ -31,6 +43,13 @@
   {"name": "SponsorshipFeeStructure",
    "type": "string",
    "description": "Indicates how the association  structures the Sponorship fees.",
+   "constraints": {
+      "enum": [
+         "tiers", 
+         "levels", 
+         "individual", 
+         "company", 
+         "other"]},
    "value": "(tiers, levels,individual, company, other)",
    "CurrentFieldName": "Sponorship Fee Structure"},
   {"name": "Gifts",

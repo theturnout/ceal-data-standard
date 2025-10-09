@@ -20,7 +20,12 @@ DueFeeStructure
 
 Indicates how the association  structures the membership fee.
 
+The value of ``DueFeeStructure`` must be one of the following:
 
+- population
+- individual member
+- member type
+- other
 
 .. _LastCollectedAnnualDues:
 
@@ -56,7 +61,12 @@ ConferenceFeeStructure
 
 Indicates how the association  structures the Conference Registriation fees.
 
+The value of ``ConferenceFeeStructure`` must be one of the following:
 
+- group
+- individual member
+- member type
+- other
 
 .. _SponsorshipFees:
 
@@ -80,7 +90,13 @@ SponsorshipFeeStructure
 
 Indicates how the association  structures the Sponorship fees.
 
+The value of ``SponsorshipFeeStructure`` must be one of the following:
 
+- tiers
+- levels
+- individual
+- company
+- other
 
 .. _Gifts:
 
@@ -238,7 +254,7 @@ The association's net assests at the end of the fiscal year in US Dollars.
 
 
 
-.. _positive decimal  (usd): ../data_types/#positive decimal  (usd)
-.. _date: ../data_types/#date
 .. _string: ../data_types/#string
 .. _boolean: ../data_types/#boolean
+.. _date: ../data_types/#date
+.. _positive decimal  (usd): ../data_types/#positive decimal  (usd)

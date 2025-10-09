@@ -68,8 +68,13 @@ ConferenceFrequency
 
 The frequency at which the association holds conferences.
 
+The value of ``ConferenceFrequency`` must be one of the following:
 
+- annual
+- biannual
+- triannual
+- other
 
-.. _boolean: ../data_types/#boolean
 .. _string: ../data_types/#string
 .. _uri: ../data_types/#uri
+.. _boolean: ../data_types/#boolean

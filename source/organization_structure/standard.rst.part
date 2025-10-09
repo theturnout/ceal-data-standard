@@ -44,7 +44,10 @@ HasNonProfitStatus
 
 Indicates if the association is non-profit or not .
 
+The value of ``HasNonProfitStatus`` must be one of the following:
 
+- non-profit
+- not non-profit
 
 .. _NonProfitType:
 
@@ -56,7 +59,11 @@ NonProfitType
 
 Indicates the type of non-profit designation the association holds.
 
+The value of ``NonProfitType`` must be one of the following:
 
+- 501(c)(3)
+- 501(c)(4)
+- 501(c)(6)
 
 .. _LeadershipSuccession:
 
@@ -68,7 +75,12 @@ LeadershipSuccession
 
 Indicates the structure used for leadership succession within the association.
 
+The value of ``LeadershipSuccession`` must be one of the following:
 
+- president elect
+- co-president
+- vice president
+- multiple  vice presidents
 
 .. _HasBylaws:
 
@@ -226,8 +238,8 @@ Indicates if the association offers a program to certify its members.
 
 
 
+.. _positive integer: ../data_types/#positive integer
+.. _date: ../data_types/#date
 .. _uri: ../data_types/#uri
 .. _string: ../data_types/#string
-.. _date: ../data_types/#date
 .. _boolean: ../data_types/#boolean
-.. _positive integer: ../data_types/#positive integer

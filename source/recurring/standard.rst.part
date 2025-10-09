@@ -44,7 +44,11 @@ LevelOfGovernment
 
 Indicates the level of government at which the association operates.
 
+The value of ``LevelOfGovernment`` must be one of the following:
 
+- municipal/town
+- county
+- region
 
 .. _date: ../data_types/#date
 .. _string: ../data_types/#string
