@@ -1,5 +1,5 @@
-Comms and Conferences data definitions
-----------------------------------------------
+Communications and Conferences data definitions
+---------------------------------------------------------------
 
 .. include:: standard.rst.part
 
