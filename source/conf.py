@@ -7,7 +7,7 @@
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'CEAL Data Standard'
-copyright = '2025, James Houghton'
+copyright = '2025, The Turnout'
 author = 'James Houghton'
 
 # -- General configuration ---------------------------------------------------
