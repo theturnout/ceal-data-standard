@@ -42,7 +42,7 @@ HasNonProfitStatus
 
 
 
-Indicates if the association is non-profit or not .
+Indicates if the association is non-profit or not.
 
 The value of ``HasNonProfitStatus`` must be one of the following:
 
@@ -80,7 +80,7 @@ The value of ``LeadershipSuccession`` must be one of the following:
 - president elect
 - co-president
 - vice president
-- multiple  vice presidents
+- multiple vice presidents
 
 .. _HasBylaws:
 
@@ -90,7 +90,7 @@ HasBylaws
 
 
 
-Indicates if the association has bylaws governing its operations. 
+Indicates if the association has bylaws governing its operations.
 
 
 
@@ -102,7 +102,7 @@ BylawsLink
 
 
 
-A link to the most recent version of the associations bylaws document.
+A link to the most recent version of the association's bylaws document.
 
 
 
@@ -138,7 +138,7 @@ OtherPoliciesProceduresLink
 
 
 
-A link to the associations other documented policies and procedures.
+A link to the association's other documented policies and procedures.
 
 
 
@@ -174,7 +174,7 @@ HasAssociationTrainingProgram
 
 
 
-Indicates if the association offers a training program for its members .
+Indicates if the association offers a training program for its members.
 
 
 
@@ -186,7 +186,7 @@ HasStateTrainingProgram
 
 
 
-Indicates if the association particpates in or is offered training from the state.
+Indicates if the association participates in or is offered training from the state.
 
 
 
@@ -222,7 +222,7 @@ HasCommunicationTrainings
 
 
 
-Indicates if the association offers communication trainings programs.
+Indicates if the association offers communication training programs.
 
 
 
@@ -238,8 +238,8 @@ Indicates if the association offers a program to certify its members.
 
 
 
-.. _positive integer: ../data_types/#positive integer
-.. _date: ../data_types/#date
-.. _uri: ../data_types/#uri
 .. _string: ../data_types/#string
 .. _boolean: ../data_types/#boolean
+.. _uri: ../data_types/#uri
+.. _positive integer: ../data_types/#positive integer
+.. _date: ../data_types/#date

@@ -18,7 +18,7 @@ DueFeeStructure
 
 
 
-Indicates how the association  structures the membership fee.
+Indicates how the association structures the membership fee.
 
 The value of ``DueFeeStructure`` must be one of the following:
 
@@ -31,7 +31,7 @@ The value of ``DueFeeStructure`` must be one of the following:
 
 LastCollectedAnnualDues
 ```````````````````````
-**Data Type:** `positive decimal  (usd)`_
+**Data Type:** `positive decimal (usd)`_
 
 
 
@@ -47,7 +47,7 @@ ConferenceRegistrationFee
 
 
 
-Indicates whether the association collects Registration Fee
+Indicates whether the association collects registration fees.
 
 
 
@@ -59,7 +59,7 @@ ConferenceFeeStructure
 
 
 
-Indicates how the association  structures the Conference Registriation fees.
+Indicates how the association structures the conference registration fees.
 
 The value of ``ConferenceFeeStructure`` must be one of the following:
 
@@ -76,7 +76,7 @@ SponsorshipFees
 
 
 
-Indicates whether the association collects/has Sponorship Fees
+Indicates whether the association collects/has sponsorship fees.
 
 
 
@@ -88,7 +88,7 @@ SponsorshipFeeStructure
 
 
 
-Indicates how the association  structures the Sponorship fees.
+Indicates how the association structures the sponsorship fees.
 
 The value of ``SponsorshipFeeStructure`` must be one of the following:
 
@@ -106,7 +106,7 @@ Gifts
 
 
 
-Indicates whether the association collects monetary gifts
+Indicates whether the association collects monetary gifts.
 
 
 
@@ -114,11 +114,11 @@ Indicates whether the association collects monetary gifts
 
 GiftsRevenue
 ````````````
-**Data Type:** `positive decimal  (usd)`_
+**Data Type:** `positive decimal (usd)`_
 
 
 
-The total annual  Gift revenue of the association in US Dollars.
+The total annual gift revenue of the association in US dollars.
 
 
 
@@ -130,7 +130,7 @@ Grants
 
 
 
-Indicates whether the association has collected any grants
+Indicates whether the association has collected any grants.
 
 
 
@@ -138,11 +138,11 @@ Indicates whether the association has collected any grants
 
 GrantsRevenue
 `````````````
-**Data Type:** `positive decimal  (usd)`_
+**Data Type:** `positive decimal (usd)`_
 
 
 
-The total annual  Grant revenue of the association in US Dollars.
+The total annual grant revenue of the association in US dollars.
 
 
 
@@ -154,7 +154,7 @@ HasCharitableRevenue
 
 
 
-Indicates if the association has received any charitable donations
+Indicates if the association has received any charitable donations.
 
 
 
@@ -162,11 +162,11 @@ Indicates if the association has received any charitable donations
 
 CharitableRevenue
 `````````````````
-**Data Type:** `positive decimal  (usd)`_
+**Data Type:** `positive decimal (usd)`_
 
 
 
-The total annual  Charitable revenue of the association in US Dollars.
+The total annual charitable revenue of the association in US dollars.
 
 
 
@@ -190,7 +190,7 @@ ExternalScholarships
 
 
 
-Indicates whether the association offers scholarships to non-members or the public
+Indicates whether the association offers scholarships to non-members or the public.
 
 
 
@@ -198,11 +198,11 @@ Indicates whether the association offers scholarships to non-members or the publ
 
 AnnualExpenses
 ``````````````
-**Data Type:** `positive decimal  (usd)`_
+**Data Type:** `positive decimal (usd)`_
 
 
 
-Indicates the total annual expenses of the association in US Dollars.
+Indicates the total annual expenses of the association in US dollars.
 
 
 
@@ -226,7 +226,7 @@ LastDeterminationLetterDate
 
 
 
-The year of the last IRS determination letter for tax- exempt status for the association.
+The year of the last IRS determination letter for tax-exempt status for the association.
 
 
 
@@ -234,11 +234,11 @@ The year of the last IRS determination letter for tax- exempt status for the ass
 
 AnnualRevenue
 `````````````
-**Data Type:** `positive decimal  (usd)`_
+**Data Type:** `positive decimal (usd)`_
 
 
 
-The total annual  revenue of the association in US Dollars.
+The total annual revenue of the association in US dollars.
 
 
 
@@ -246,15 +246,15 @@ The total annual  revenue of the association in US Dollars.
 
 EOYNetAssets
 ````````````
-**Data Type:** `positive decimal  (usd)`_
+**Data Type:** `positive decimal (usd)`_
 
 
 
-The association's net assests at the end of the fiscal year in US Dollars.
+The association's net assets at the end of the fiscal year in US dollars.
 
 
 
+.. _date: ../data_types/#date
 .. _string: ../data_types/#string
 .. _boolean: ../data_types/#boolean
-.. _date: ../data_types/#date
-.. _positive decimal  (usd): ../data_types/#positive decimal  (usd)
+.. _positive decimal (usd): ../data_types/#positive decimal (usd)

@@ -30,7 +30,7 @@ NumberOfPaidBoardMembers
 
 
 
-The number of paid board members of an association
+The number of paid board members of an association.
 
 
 
@@ -66,19 +66,19 @@ NumberOfTotalMembers
 
 
 
-The number of total members in an association
+The number of total members in an association.
 
 
 
-.. _NumberofVotingMembers:
+.. _NumberOfVotingMembers:
 
-NumberofVotingMembers
+NumberOfVotingMembers
 `````````````````````
 **Data Type:** `positive integer`_
 
 
 
-The number of voting members in an association
+The number of voting members in an association.
 
 
 
@@ -90,7 +90,7 @@ NumberOfNonVotingMembers
 
 
 
-The number of non-voting nembers in an association
+The number of non-voting members in an association.
 
 
 
@@ -126,7 +126,7 @@ HasLawyer
 
 
 
-Indicates whether the association has a lawyer
+Indicates whether the association has a lawyer.
 
 
 
@@ -142,5 +142,5 @@ The total number of members an association has.
 
 
 
-.. _positive integer: ../data_types/#positive integer
 .. _boolean: ../data_types/#boolean
+.. _positive integer: ../data_types/#positive integer
