@@ -18,7 +18,7 @@ WebsiteLink
 
 
 
-Link to the website
+Link to the website.
 
 
 
@@ -42,7 +42,7 @@ HasMembersPortal
 
 
 
-Indicates if the associations website has a members only portal.
+Indicates if the association's website has a members-only portal.
 
 
 
@@ -75,6 +75,6 @@ The value of ``ConferenceFrequency`` must be one of the following:
 - triannual
 - other
 
-.. _string: ../data_types/#string
 .. _uri: ../data_types/#uri
+.. _string: ../data_types/#string
 .. _boolean: ../data_types/#boolean
