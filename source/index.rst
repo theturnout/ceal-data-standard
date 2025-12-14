@@ -3,9 +3,8 @@
    You can adapt this file completely to your liking, but it should at least
    contain the root `toctree` directive.
 
-Welcome to CEAL data standard's documentation!
----------------------------------------------------------
-
+CEAL data standard documentation
+--------------------------------
 .. toctree::
    :maxdepth: 3
    :caption: Contents:
@@ -17,14 +16,8 @@ Welcome to CEAL data standard's documentation!
    recurring/index
    data_types/index
 
-
-
 Indices and tables
 ==================
-
-
 * :ref:`genindex`
 * :ref:`modindex`
 * :ref:`search`
-
-
