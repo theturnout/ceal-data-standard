@@ -5,7 +5,33 @@ requires-python = ">=3.12"
 dependencies = []
 
 [dependency-groups]
+dev = [
+    "frictionless>=5.18.1",
+    "ruff>=0.14.9",
+]
 docs = [
     "furo>=2025.9.25",
     "sphinx==8.2.3",
 ]
+
+[tool.ruff]
+# Set the maximum line length to 79.
+line-length = 79
+
+[tool.ruff.lint]
+# Add the `line-too-long` rule to the enforced rule set.
+extend-select = [
+    "E501",
+    "UP",  # pyupgrade
+    "D",   # pydocstyle
+]
+
+ignore = [
+    'D203',
+    'D205',
+    'D212', # See https://github.com/charliermarsh/ruff/issues/2281
+]
+
+# Configure single quotes
+[tool.ruff.format]
+quote-style = 'single'

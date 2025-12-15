@@ -31,3 +31,21 @@ uv run python -m http.server --directory build
 ```
 
 Open a browser and connect to [http://localhost:8000](http://localhost:8000) and you should see the documentation.
+
+### Contributing
+Before checking in any code, all changes to the Table Schema files must validate and the code must be checked and formatted according to the [ruff](https://docs.astral.sh/ruff/) rulesets.
+
+#### Validate schemas and data validations
+Run the following command and fix any errors:
+
+```sh
+uv run --group dev python validate_schemas.py --test-data
+```
+
+#### Check and format code
+Run the following commands and fix any errors:
+
+```sh
+uv run ruff check --fix
+uv run ruff format
+```

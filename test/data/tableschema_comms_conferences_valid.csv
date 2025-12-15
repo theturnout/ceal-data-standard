@@ -1,0 +1,11 @@
+HasEmailList,WebsiteLink,HasPublicWebsite,HasMembersPortal,HasSocialMediaPresence,ConferenceFrequency
+true,http://example.com,true,true,true,annual
+false,http://test.org,false,false,false,biannual
+true,https://mysite.net,true,false,true,triannual
+false,https://abc.com,false,true,false,other
+true,http://site.com,true,true,true,annual
+false,https://web.org,false,false,true,biannual
+true,http://foo.com,true,false,false,triannual
+false,https://bar.net,false,true,true,other
+true,http://baz.org,true,true,false,annual
+false,https://qux.com,false,false,true,biannual

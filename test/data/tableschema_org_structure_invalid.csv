@@ -1,0 +1,11 @@
+IsPartOfRegionalAssociation,HasCommittees,NumberOfCommittees,HasNonProfitStatus,NonProfitType,LeadershipSuccession,HasBylaws,BylawsLink,LastBylawsUpdateDate,HasOtherPoliciesProcedures,OtherPoliciesProceduresLink,HasElectionDutiesOnly,HasMentorshipProgram,HasAssociationTrainingProgram,HasStateTrainingProgram,HasTechnicalTrainings,HasSecurityBestPractices,HasCommunicationTrainings,HasCertificationProgram
+maybe,yes,-5,non-profit,501(c)(3),president elect,true,http://bylaws.com,2024-01-01,true,http://policies.com,false,true,true,true,true,true,true,true
+false,false,0,not non-profit,,co-president,false,,2023-12-31,false,,true,false,false,false,false,false,false,false
+true,true,3,non-profit,501(c)(4),vice president,true,http://bylaws.org,2023-11-20,true,http://policies.org,false,true,true,true,true,true,true,true
+false,false,0,not non-profit,,multiple vice presidents,false,,2022-10-10,false,,true,false,false,false,false,false,false,false
+true,true,7,non-profit,501(c)(6),president elect,true,http://bylaws.net,2021-09-09,true,http://policies.net,false,true,true,true,true,true,true,true
+false,false,0,not non-profit,,co-president,false,,2020-08-08,false,,true,false,false,false,false,false,false,false
+true,true,2,non-profit,501(c)(3),vice president,true,http://bylaws.edu,2019-07-07,true,http://policies.edu,false,true,true,true,true,true,true,true
+false,false,0,not non-profit,,multiple vice presidents,false,,2018-06-06,false,,true,false,false,false,false,false,false,false
+true,true,4,non-profit,501(c)(4),president elect,true,http://bylaws.gov,2017-05-05,true,http://policies.gov,false,true,true,true,true,true,true,true
+false,false,0,not non-profit,,co-president,false,,2016-04-04,false,,true,false,false,false,false,false,false,false
