@@ -1,0 +1,11 @@
+HasExecutiveDirector,NumberOfBoardMembers,NumberOfPaidBoardMembers,HasPaidStaff,NumberOfPaidStaff,NumberOfTotalMembers,NumberOfVotingMembers,NumberOfNonVotingMembers,HasAccountant,HasLobbyist,HasLawyer,NumberOfMembers
+maybe,ten,2,true,5,100,80,20,yes,no,yes,100
+false,-7,0,false,0,50,40,10,false,false,false,50
+true,12,three,true,6,120,100,20,true,true,true,120
+false,5,0,false,0,thirty,25,5,false,false,false,30
+true,15,5,true,10,200,180,20,true,true,true,200
+false,8,1,false,0,60,50,ten,false,false,false,60
+true,9,2,true,4,90,70,20,true,false,true,90
+false,6,0,false,0,40,35,5,false,false,false,40
+true,11,4,true,8,150,130,20,true,true,true,onefifty
+false,4,0,false,0,20,15,5,false,false,false,20
