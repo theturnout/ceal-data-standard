@@ -1,4 +1,9 @@
-{"fields": [{"name": "HasEmailList",
+{"name": "comms_conferences",
+ "title": "Communications and Conferences Information",
+ "description": "This table contains information about the communication channels and conference frequency of associations, including whether they maintain an email list, have a public website, a members-only portal, a social media presence, and the frequency of their conferences.",
+   "version": "1.0.0",
+   
+   "fields": [{"name": "HasEmailList",
    "type": "boolean",
    "description": "Indicates whether the association maintains an email list for internal/external communications.",
    "value": "(true, false)",

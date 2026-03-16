@@ -1,4 +1,9 @@
-{"fields": [{"name": "HasRequiredDues",
+{"name": "tableschema_finances",
+ "title": "Finances",
+ "description": "This table contains information about the finances of associations, including details about dues, fees, sponsorships, gifts, grants, scholarships, expenses, revenues, and tax-related information.",
+   "version": "1.0.0",
+   
+   "fields": [{"name": "HasRequiredDues",
    "type": "boolean",
    "description": "Indicates whether the association requires members to pay annual dues.",
    "value": "(true,false)",
