@@ -9,22 +9,18 @@ from pathlib import Path
 
 DEFAULT_SCHEMA_FILES = [
     'tableschema.json',
-    'tableschema_comms_conferences.json',
-    'tableschema_finances.json',
-    'tableschema_org_structure.json',
-    'tableschema_recurring.json',
 ]
 
 
 def test_schema_data(base: Path, all_valid: bool) -> bool:
     """
     Validate CSV test data files against their corresponding schemas.
-    This function searches for CSV files in the 'test/data' directory under
-    the given base path.
 
-    For each CSV file, it determines the appropriate schema based on the file
-    name prefix, loads the schema, and validates the CSV file against it. The
-    function expects test files to be named with either '_valid' or '_invalid'
+    This function searches for CSV files in the 'test/data' directory under
+    the given base path. All test CSVs are validated against the single
+    combined tableschema.json.
+
+    Test files are expected to be named with either '_valid' or '_invalid'
     in their names to indicate the expected validation outcome.
     Positional arguments:
         base (Path) -- The base directory containing the 'test/data' directory
@@ -37,50 +33,38 @@ def test_schema_data(base: Path, all_valid: bool) -> bool:
         Prints the validation status of each test file to the console.
     """
     test_data_dir = base / 'test' / 'data'
-    # Map schema base names to schema file
-    schema_map = {Path(f).stem: base / f for f in DEFAULT_SCHEMA_FILES}
+    schema_path = base / 'tableschema.json'
 
     print('\n--- Test Data Validation ---')
-    for csv_file in sorted(test_data_dir.glob('*.csv')):
-        # Determine schema by prefix
-        schema_stem, separator, suffix = csv_file.name.rpartition('_')
-        schema_path = schema_map.get(csv_file.name.rpartition('_')[0], Path())
-        if csv_file.name.startswith(schema_stem):
-            print(
-                f'Testing {csv_file.name} against {schema_path.name} ...',
-                end=' ',
+    for csv_file in sorted(test_data_dir.glob('tableschema_combined_*.csv')):
+        print(
+            f'Testing {csv_file.name} against {schema_path.name} ...',
+            end=' ',
+        )
+        try:
+            schema = Schema.from_descriptor(str(schema_path.relative_to(base)))
+            resource = Resource(
+                path=str(csv_file.relative_to(base)), schema=schema
             )
-            try:
-                schema = Schema.from_descriptor(
-                    str(schema_path.relative_to(base))
-                )
-                resource = Resource(
-                    path=str(csv_file.relative_to(base)), schema=schema
-                )
 
-                report = resource.validate()
-                is_valid = report.valid
-                # Print result
-                if '_valid' in csv_file.name:
-                    if is_valid:
-                        print('VALID (as expected)')
-                    else:
-                        print('INVALID (unexpected)')
-                        all_valid = False
-                elif '_invalid' in csv_file.name:
-                    if not is_valid:
-                        print('INVALID (as expected)')
-                    else:
-                        print('VALID (unexpected)', report)
-                        all_valid = False
+            report = resource.validate()
+            is_valid = report.valid
+            if '_valid' in csv_file.name:
+                if is_valid:
+                    print('VALID (as expected)')
                 else:
-                    print('Unknown test type')
-            except Exception as e:
-                print(f'ERROR: {e}')
-                all_valid = False
-
-        else:
-            print(f'No schema found for {csv_file.name}')
+                    print('INVALID (unexpected)')
+                    all_valid = False
+            elif '_invalid' in csv_file.name:
+                if not is_valid:
+                    print('INVALID (as expected)')
+                else:
+                    print('VALID (unexpected)', report)
+                    all_valid = False
+            else:
+                print('Unknown test type')
+        except Exception as e:
+            print(f'ERROR: {e}')
             all_valid = False
 
     return all_valid
