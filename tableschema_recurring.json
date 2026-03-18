@@ -1,4 +1,9 @@
-{"fields": [{"name": "StateName",
+{"name": "tableschema_recurring",
+ "title": "Recurring Information",
+ "description": "This table contains information about recurring details of associations, including the state name, the association name, the date of the last update, and the level of government at which the association operates.",
+   "version": "1.0.0",
+
+   "fields": [{"name": "StateName",
    "type": "string",
    "description": "The name of the state where the association is located.",
    "value": "The full state name (e.g., Alaska, Arkansas, etc.) and not the abbreviation.",

@@ -1,4 +1,9 @@
-{"fields": [{"name": "IsPartOfRegionalAssociation",
+{"name": "tableschema_org_structure",
+ "title": "Organizational Structure",
+ "description": "This table contains information about the organizational structure of associations, including details about regional associations, committees, non-profit status, leadership succession, bylaws, policies and procedures, training programs, and certification programs.",
+   "version": "1.0.0",
+   
+   "fields": [{"name": "IsPartOfRegionalAssociation",
    "type": "boolean",
    "description": "Indicates if the association is part of a expanded/regional association.",
    "value": "(true, false)",

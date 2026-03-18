@@ -1,4 +1,10 @@
-{"fields": [{"name": "HasExecutiveDirector",
+{"name": "tableschema_staffing_leadership",
+ "title": "Staffing and Leadership",
+ "description": "This table contains information about the staffing and leadership of associations, including details about executive directors, board members, paid staff, and other key personnel.",
+ "version": "1.0.0",
+   
+   
+   "fields": [{"name": "HasExecutiveDirector",
    "type": "boolean",
    "description": "Indicates whether the association has an Executive Director.",
    "value": "(true, false)",
