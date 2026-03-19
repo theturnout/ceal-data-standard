@@ -44,10 +44,7 @@ HasNonProfitStatus
 
 Indicates if the association is non-profit or not.
 
-The value of ``HasNonProfitStatus`` must be one of the following:
 
-- non-profit
-- not non-profit
 
 .. _NonProfitType:
 
@@ -238,8 +235,8 @@ Indicates if the association offers a program to certify its members.
 
 
 
-.. _string: ../data_types/#string
 .. _boolean: ../data_types/#boolean
-.. _uri: ../data_types/#uri
-.. _positive integer: ../data_types/#positive integer
 .. _date: ../data_types/#date
+.. _positive integer: ../data_types/#positive integer
+.. _string: ../data_types/#string
+.. _uri: ../data_types/#uri

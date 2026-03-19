@@ -75,6 +75,6 @@ The value of ``ConferenceFrequency`` must be one of the following:
 - triannual
 - other
 
-.. _uri: ../data_types/#uri
-.. _string: ../data_types/#string
 .. _boolean: ../data_types/#boolean
+.. _string: ../data_types/#string
+.. _uri: ../data_types/#uri

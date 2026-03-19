@@ -254,7 +254,7 @@ The association's net assets at the end of the fiscal year in US dollars.
 
 
 
-.. _date: ../data_types/#date
-.. _string: ../data_types/#string
 .. _boolean: ../data_types/#boolean
+.. _date: ../data_types/#date
 .. _positive decimal (usd): ../data_types/#positive decimal (usd)
+.. _string: ../data_types/#string

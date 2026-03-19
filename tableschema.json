@@ -1,0 +1,592 @@
+{
+    "name": "ceal_data_standard",
+    "title": "CEAL Data Standard",
+    "description": "This table contains the complete CEAL data standard, including recurring association information, communications and conferences, finances, organizational structure, and staffing and leadership.",
+    "version": "1.0.0",
+    "ceal$sections": [
+        {
+            "name": "recurring",
+            "title": "Recurring Information",
+            "description": "This table contains information about recurring details of associations, including the state name, the association name, the date of the last update, and the level of government at which the association operates.",
+            "docPath": "source/recurring/standard.rst.part"
+        },
+        {
+            "name": "comms_conferences",
+            "title": "Communications and Conferences Information",
+            "description": "This table contains information about the communication channels and conference frequency of associations, including whether they maintain an email list, have a public website, a members-only portal, a social media presence, and the frequency of their conferences.",
+            "docPath": "source/comms_conferences/standard.rst.part"
+        },
+        {
+            "name": "finances",
+            "title": "Finances",
+            "description": "This table contains information about the finances of associations, including details about dues, fees, sponsorships, gifts, grants, scholarships, expenses, revenues, and tax-related information.",
+            "docPath": "source/finances/standard.rst.part"
+        },
+        {
+            "name": "org_structure",
+            "title": "Organizational Structure",
+            "description": "This table contains information about the organizational structure of associations, including details about regional associations, committees, non-profit status, leadership succession, bylaws, policies and procedures, training programs, and certification programs.",
+            "docPath": "source/organization_structure/standard.rst.part"
+        },
+        {
+            "name": "staffing_leadership",
+            "title": "Staffing and Leadership",
+            "description": "This table contains information about the staffing and leadership of associations, including details about executive directors, board members, paid staff, and other key personnel.",
+            "docPath": "source/staffing_leadership/standard.rst.part"
+        }
+    ],
+    "fields": [
+        {
+            "name": "StateName",
+            "type": "string",
+            "description": "The name of the state where the association is located.",
+            "value": "The full state name (e.g., Alaska, Arkansas, etc.) and not the abbreviation.",
+            "CurrentFieldName": "State",
+            "ceal$section": "recurring"
+        },
+        {
+            "name": "AssociationName",
+            "type": "string",
+            "description": "The official name of the state association.",
+            "value": "full association name as it appears on the website and/or tax returns.",
+            "CurrentFieldName": "Association Name",
+            "ceal$section": "recurring"
+        },
+        {
+            "name": "LastUpdatedDate",
+            "type": "date",
+            "description": "Indicates the last time the association's information was updated internally.",
+            "value": "all dates in the set must conform to the iso 8601 standard on dates. the format model of such a date is yyyy-mm-dd.",
+            "CurrentFieldName": "Date of Last Update",
+            "ceal$section": "recurring"
+        },
+        {
+            "name": "LevelOfGovernment",
+            "type": "string",
+            "description": "Indicates the level of government at which the association operates.",
+            "constraints": {
+                "enum": [
+                    "municipal/town",
+                    "county",
+                    "region"
+                ]
+            },
+            "value": "municipal/town, county, region",
+            "CurrentFieldName": "Level of Government",
+            "ceal$section": "recurring"
+        },
+        {
+            "name": "HasEmailList",
+            "type": "boolean",
+            "description": "Indicates whether the association maintains an email list for internal/external communications.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Email List",
+            "ceal$section": "comms_conferences"
+        },
+        {
+            "name": "WebsiteLink",
+            "type": "string",
+            "format": "uri",
+            "description": "Link to the website.",
+            "value": "uri format",
+            "CurrentFieldName": "Website",
+            "ceal$section": "comms_conferences"
+        },
+        {
+            "name": "HasPublicWebsite",
+            "type": "boolean",
+            "description": "Indicates whether the association has a website for the general public.",
+            "value": "(true,false)",
+            "CurrentFieldName": "Public Website",
+            "ceal$section": "comms_conferences"
+        },
+        {
+            "name": "HasMembersPortal",
+            "type": "boolean",
+            "description": "Indicates if the association's website has a members-only portal.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Portal",
+            "ceal$section": "comms_conferences"
+        },
+        {
+            "name": "HasSocialMediaPresence",
+            "type": "boolean",
+            "description": "Indicates if the association has a presence on social media platforms.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Social Media Presence",
+            "ceal$section": "comms_conferences"
+        },
+        {
+            "name": "ConferenceFrequency",
+            "type": "string",
+            "description": "The frequency at which the association holds conferences.",
+            "constraints": {
+                "enum": [
+                    "annual",
+                    "biannual",
+                    "triannual",
+                    "other"
+                ]
+            },
+            "value": "(annual, biannual, triannual, other)",
+            "CurrentFieldName": "Conference Frequency",
+            "ceal$section": "comms_conferences"
+        },
+        {
+            "name": "HasRequiredDues",
+            "type": "boolean",
+            "description": "Indicates whether the association requires members to pay annual dues.",
+            "value": "(true,false)",
+            "CurrentFieldName": "Requires Dues",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "DueFeeStructure",
+            "type": "string",
+            "description": "Indicates how the association structures the membership fee.",
+            "constraints": {
+                "enum": [
+                    "population",
+                    "individual member",
+                    "member type",
+                    "other"
+                ]
+            },
+            "value": "(population, individual member, member type, other)",
+            "CurrentFieldName": "Due Fee Structure",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "LastCollectedAnnualDues",
+            "type": "number",
+            "bareNumber": false,
+            "description": "Indicates the total amount of the annual dues last collected.",
+            "value": "non-negative decimal",
+            "CurrentFieldName": "Last Collected Annual Dues",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "ConferenceRegistrationFee",
+            "type": "boolean",
+            "description": "Indicates whether the association collects registration fees.",
+            "value": "(true,false)",
+            "CurrentFieldName": "Conference Registration Fee",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "ConferenceFeeStructure",
+            "type": "string",
+            "description": "Indicates how the association structures the conference registration fees.",
+            "constraints": {
+                "enum": [
+                    "group",
+                    "individual member",
+                    "member type",
+                    "other"
+                ]
+            },
+            "value": "(group, individual member, member type, other)",
+            "CurrentFieldName": "Conference Registration Fee Structure",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "SponsorshipFees",
+            "type": "boolean",
+            "description": "Indicates whether the association collects/has sponsorship fees.",
+            "value": "(true,false)",
+            "CurrentFieldName": "Sponsorship Fees",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "SponsorshipFeeStructure",
+            "type": "string",
+            "description": "Indicates how the association structures the sponsorship fees.",
+            "constraints": {
+                "enum": [
+                    "tiers",
+                    "levels",
+                    "individual",
+                    "company",
+                    "other"
+                ]
+            },
+            "value": "(tiers, levels,individual, company, other)",
+            "CurrentFieldName": "Sponsorship Fee Structure",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "Gifts",
+            "type": "boolean",
+            "description": "Indicates whether the association collects monetary gifts.",
+            "value": "(true,false)",
+            "CurrentFieldName": "Gifts",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "GiftsRevenue",
+            "type": "number",
+            "bareNumber": false,
+            "description": "The total annual gift revenue of the association in US dollars.",
+            "value": "non-negative decimal",
+            "CurrentFieldName": "Gift Revenue",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "Grants",
+            "type": "boolean",
+            "description": "Indicates whether the association has collected any grants.",
+            "value": "(true,false)",
+            "CurrentFieldName": "Grants",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "GrantsRevenue",
+            "type": "number",
+            "bareNumber": false,
+            "description": "The total annual grant revenue of the association in US dollars.",
+            "value": "non-negative decimal",
+            "CurrentFieldName": "Grants Revenue",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "HasCharitableRevenue",
+            "type": "boolean",
+            "description": "Indicates if the association has received any charitable donations.",
+            "value": "(true,false)",
+            "CurrentFieldName": "Has Charitable Revenue",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "CharitableRevenue",
+            "type": "number",
+            "bareNumber": false,
+            "description": "The total annual charitable revenue of the association in US dollars.",
+            "value": "non-negative decimal",
+            "CurrentFieldName": "Charitable Revenue",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "InternalScholarship",
+            "type": "boolean",
+            "description": "Indicates whether the association offers scholarships to members or staff.",
+            "value": "(true,false)",
+            "CurrentFieldName": "Internal Scholarships",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "ExternalScholarships",
+            "type": "boolean",
+            "description": "Indicates whether the association offers scholarships to non-members or the public.",
+            "value": "(true,false)",
+            "CurrentFieldName": "External Scholarships",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "AnnualExpenses",
+            "type": "number",
+            "bareNumber": false,
+            "description": "Indicates the total annual expenses of the association in US dollars.",
+            "value": "non-negative decimal",
+            "CurrentFieldName": "Annual Expenses (USD)",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "LastTaxReturnDate",
+            "type": "date",
+            "description": "The year of the last submitted IRS tax report by the association.",
+            "value": "all dates in the set must conform to the iso 8601 standard on dates. the format model of such a date is yyyy-mm-dd",
+            "CurrentFieldName": "Last IRS Report",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "LastDeterminationLetterDate",
+            "type": "date",
+            "description": "The year of the last IRS determination letter for tax-exempt status for the association.",
+            "value": "all dates in the set must conform to the iso 8601 standard on dates. the format model of such a date is yyyy-mm-dd",
+            "CurrentFieldName": "Last Determination Letter",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "AnnualRevenue",
+            "type": "number",
+            "bareNumber": false,
+            "description": "The total annual revenue of the association in US dollars.",
+            "value": "non-negative decimal",
+            "CurrentFieldName": "Annual Revenue (USD)",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "EOYNetAssets",
+            "type": "number",
+            "bareNumber": false,
+            "description": "The association's net assets at the end of the fiscal year in US dollars.",
+            "value": "non-negative decimal",
+            "CurrentFieldName": "EOY Net Assets (USD)",
+            "ceal$section": "finances"
+        },
+        {
+            "name": "IsPartOfRegionalAssociation",
+            "type": "boolean",
+            "description": "Indicates if the association is part of a expanded/regional association.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Part Of Larger County Association",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "HasCommittees",
+            "type": "boolean",
+            "description": "Indicates if the association has committees.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Has Committees",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "NumberOfCommittees",
+            "type": "integer",
+            "description": "Indicates the total number of committees within the association.",
+            "value": "non-negative integer",
+            "CurrentFieldName": "Number of Committees",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "HasNonProfitStatus",
+            "type": "boolean",
+            "description": "Indicates if the association is non-profit or not.",
+            "CurrentFieldName": "Non-Profit Status",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "NonProfitType",
+            "type": "string",
+            "description": "Indicates the type of non-profit designation the association holds.",
+            "constraints": {
+                "enum": [
+                    "501(c)(3)",
+                    "501(c)(4)",
+                    "501(c)(6)"
+                ]
+            },
+            "value": "(501(c)(3), 501(c)(4), 501(c)(6))",
+            "CurrentFieldName": "Type of Non-Profit",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "LeadershipSuccession",
+            "type": "string",
+            "description": "Indicates the structure used for leadership succession within the association.",
+            "constraints": {
+                "enum": [
+                    "president elect",
+                    "co-president",
+                    "vice president",
+                    "multiple vice presidents"
+                ]
+            },
+            "value": "(president elect, co-president, vice president, multiple vice presidents)",
+            "CurrentFieldName": "Leadership Succession Model",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "HasBylaws",
+            "type": "boolean",
+            "description": "Indicates if the association has bylaws governing its operations.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Bylaws",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "BylawsLink",
+            "type": "string",
+            "format": "uri",
+            "description": "A link to the most recent version of the association's bylaws document.",
+            "value": "uri format",
+            "CurrentFieldName": "Bylaws Link",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "LastBylawsUpdateDate",
+            "type": "date",
+            "description": "The date of the last time the bylaws were updated.",
+            "value": "all dates in the set must conform to the iso 8601 standard on dates. the format model of such a date is yyyy-mm-dd",
+            "CurrentFieldName": "Last Bylaws Update",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "HasOtherPoliciesProcedures",
+            "type": "boolean",
+            "description": "Indicates if the association has other documented policies or procedures.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Other Policies/Procedures",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "OtherPoliciesProceduresLink",
+            "type": "string",
+            "format": "uri",
+            "description": "A link to the association's other documented policies and procedures.",
+            "value": "uri format",
+            "CurrentFieldName": "Link to Other Policies/Procedures",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "HasElectionDutiesOnly",
+            "type": "boolean",
+            "description": "Indicates if the association is exclusively responsible for elections.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Election Duties Only",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "HasMentorshipProgram",
+            "type": "boolean",
+            "description": "Indicates if the association offers a mentorship program.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Mentorship Program",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "HasAssociationTrainingProgram",
+            "type": "boolean",
+            "description": "Indicates if the association offers a training program for its members.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Assoc. Training Program",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "HasStateTrainingProgram",
+            "type": "boolean",
+            "description": "Indicates if the association participates in or is offered training from the state.",
+            "value": "(true, false)",
+            "CurrentFieldName": "State Training Program",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "HasTechnicalTrainings",
+            "type": "boolean",
+            "description": "Indicates if the association offers any technical programs.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Technical Trainings",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "HasSecurityBestPractices",
+            "type": "boolean",
+            "description": "Indicates if the association has security best practices training or guidelines.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Security Best Practices",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "HasCommunicationTrainings",
+            "type": "boolean",
+            "description": "Indicates if the association offers communication training programs.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Communication Trainings",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "HasCertificationProgram",
+            "type": "boolean",
+            "description": "Indicates if the association offers a program to certify its members.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Certification Program",
+            "ceal$section": "org_structure"
+        },
+        {
+            "name": "HasExecutiveDirector",
+            "type": "boolean",
+            "description": "Indicates whether the association has an Executive Director.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Executive Director",
+            "ceal$section": "staffing_leadership"
+        },
+        {
+            "name": "NumberOfBoardMembers",
+            "type": "integer",
+            "description": "Indicates the total number of members on the association's board.",
+            "value": "non-negative integer",
+            "CurrentFieldName": "Number Of Board Members",
+            "ceal$section": "staffing_leadership"
+        },
+        {
+            "name": "NumberOfPaidBoardMembers",
+            "type": "integer",
+            "description": "The number of paid board members of an association.",
+            "value": "non-negative integer",
+            "CurrentFieldName": "Number of Paid Board Members",
+            "ceal$section": "staffing_leadership"
+        },
+        {
+            "name": "HasPaidStaff",
+            "type": "boolean",
+            "description": "Indicates whether the association has paid staff.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Paid Staff",
+            "ceal$section": "staffing_leadership"
+        },
+        {
+            "name": "NumberOfPaidStaff",
+            "type": "integer",
+            "description": "The number of paid staff members in the association.",
+            "value": "non-negative integer",
+            "CurrentFieldName": "Number Of Paid Staff",
+            "ceal$section": "staffing_leadership"
+        },
+        {
+            "name": "NumberOfTotalMembers",
+            "type": "integer",
+            "description": "The number of total members in an association.",
+            "value": "non-negative integer",
+            "CurrentFieldName": "Number of Total Members",
+            "ceal$section": "staffing_leadership"
+        },
+        {
+            "name": "NumberOfVotingMembers",
+            "type": "integer",
+            "description": "The number of voting members in an association.",
+            "value": "non-negative integer",
+            "CurrentFieldName": "Number of Voting Members",
+            "ceal$section": "staffing_leadership"
+        },
+        {
+            "name": "NumberOfNonVotingMembers",
+            "type": "integer",
+            "description": "The number of non-voting members in an association.",
+            "value": "non-negative integer",
+            "CurrentFieldName": "Number Non-Voting Members",
+            "ceal$section": "staffing_leadership"
+        },
+        {
+            "name": "HasAccountant",
+            "type": "boolean",
+            "description": "Indicates whether the association has an accountant.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Accountant",
+            "ceal$section": "staffing_leadership"
+        },
+        {
+            "name": "HasLobbyist",
+            "type": "boolean",
+            "description": "Indicates whether the association has a lobbyist.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Lobbyist",
+            "ceal$section": "staffing_leadership"
+        },
+        {
+            "name": "HasLawyer",
+            "type": "boolean",
+            "description": "Indicates whether the association has a lawyer.",
+            "value": "(true, false)",
+            "CurrentFieldName": "Lawyer",
+            "ceal$section": "staffing_leadership"
+        },
+        {
+            "name": "NumberOfMembers",
+            "type": "integer",
+            "description": "The total number of members an association has.",
+            "value": "non-negative integer",
+            "CurrentFieldName": "Number of Members",
+            "ceal$section": "staffing_leadership"
+        }
+    ]
+}

@@ -1,9 +1,11 @@
 """Parse tableschema to autogenerate documentation."""
 
+import argparse
 import re
 import json
 from pathlib import Path
-import sys
+
+from frictionless import Schema
 
 
 def decorate_links(text, words):
@@ -32,14 +34,30 @@ def decorate_links(text, words):
     return ''.join([output, text[i:]])
 
 
-def create_docs(fields):
+def get_display_type(field):
+    """
+    Map a Frictionless field type to its display name for documentation.
+
+    Uses the field's format (e.g. 'uri') when available, otherwise maps
+    the Frictionless type to the name used in the data_types page.
+    """
+    if field.get('format') == 'uri':
+        return 'uri'
+    type_map = {
+        'number': 'positive decimal (usd)',
+        'integer': 'positive integer',
+    }
+    return type_map.get(field['type'], field['type'])
+
+
+def create_docs(fields, output_file):
     """
     Create rst documentation fragment from tableschema fields.
 
     Positional arguments
     fields -- tableschema fields
+    output_file -- path to write the rst fragment to
     """
-    output_file = Path(str(sys.argv[2]))
     core_template = """{ref_label}
 
 {name}
@@ -55,7 +73,7 @@ def create_docs(fields):
 """
     data_type_reference_url_tmpl = '../data_types/#{}'
     field_names = [field['name'] for field in fields]
-    data_types = list(set([field['type'] for field in fields]))
+    data_types = sorted(set(get_display_type(field) for field in fields))
 
     with output_file.open('w') as rst:
         for field in fields:
@@ -102,7 +120,7 @@ def create_docs(fields):
                     ref_label='.. _{}:'.format(field['name']),
                     name=field['name'],
                     name_header='`' * len(field['name']),
-                    data_type='**Data Type:** `{}`_'.format(field['type']),
+                    data_type=f'**Data Type:** `{get_display_type(field)}`_',
                     constraints=f'*{constraints}*' if constraints else '',
                     description=decorate_links(
                         field['description'], field_names
@@ -121,15 +139,70 @@ def create_docs(fields):
 
 def main():
     """Start the process of generating documentation."""
-    # added command line argument for tableschema path
-    tableschema = Path(str(sys.argv[1]))
+    parser = argparse.ArgumentParser(
+        description='Generate rst documentation from a tableschema.',
+    )
+    parser.add_argument(
+        'schema',
+        help='Path to the tableschema JSON file.',
+    )
+    parser.add_argument(
+        'output',
+        nargs='?',
+        default=None,
+        help=('Path to the output rst file. Required when --section is used.'),
+    )
+    parser.add_argument(
+        '--section',
+        help=(
+            'Generate docs only for fields matching this ceal$section value.'
+        ),
+    )
+    parser.add_argument(
+        '--all-sections',
+        action='store_true',
+        help=(
+            'Generate docs for all sections defined in '
+            'ceal$sections, using docPath for output paths.'
+        ),
+    )
+    args = parser.parse_args()
 
-    if tableschema.exists():
-        with tableschema.open() as data_file:
-            data = json.loads(data_file.read())
-            json_fields = [field for field in data['fields']]
+    tableschema = Path(args.schema)
+    if not tableschema.exists():
+        return    
+    # will throw if the schema is invalid, which is fine
+    Schema.from_descriptor(tableschema)
+    with tableschema.open() as data_file:
+        data = json.loads(data_file.read())
 
-            create_docs(json_fields)
+    all_fields = data['fields']
+
+    if args.all_sections:
+        sections = data.get('ceal$sections', [])
+        base = tableschema.parent
+        for section in sections:
+            section_fields = [
+                f
+                for f in all_fields
+                if f.get('ceal$section') == section['name']
+            ]
+            output_file = base / section['docPath']
+            create_docs(section_fields, output_file)
+            print(f'Wrote {output_file}')
+
+    elif args.section:
+        if not args.output:
+            parser.error('output path is required with --section')
+        section_fields = [
+            f for f in all_fields if f.get('ceal$section') == args.section
+        ]
+        create_docs(section_fields, Path(args.output))
+
+    else:
+        if not args.output:
+            parser.error('output path is required')
+        create_docs(all_fields, Path(args.output))
 
 
 if __name__ == '__main__':
