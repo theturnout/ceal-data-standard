@@ -5,6 +5,8 @@ import re
 import json
 from pathlib import Path
 
+from frictionless import Schema
+
 
 def decorate_links(text, words):
     """
@@ -168,8 +170,9 @@ def main():
 
     tableschema = Path(args.schema)
     if not tableschema.exists():
-        return
-
+        return    
+    # will throw if the schema is invalid, which is fine
+    Schema.from_descriptor(tableschema)
     with tableschema.open() as data_file:
         data = json.loads(data_file.read())
 
